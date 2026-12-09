@@ -209,10 +209,16 @@ export const path = {
       note: "Network access control, web security, detection.",
     },
     {
+      when: "2026",
+      role: "CompTIA CySA+",
+      org: "Certification",
+      note: "Earned in November 2026.",
+    },
+    {
       when: "2024",
       role: "CompTIA Security+",
       org: "Certification",
-      note: "Valid through 2027. CySA+ in progress.",
+      note: "Valid through 2029.",
     },
     {
       when: "2022",
